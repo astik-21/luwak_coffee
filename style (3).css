@@ -1,0 +1,637 @@
+/* ===== Переменные и сброс ===== */
+:root {
+  --paper: #f4f1ea;
+  --sand: #e9e2d3;
+  --ink: #141414;
+  --green: #2f4a3a;
+  --green-dark: #213529;
+  --gold: #d9a35f;
+  --muted: #5d5d56;
+  --line: rgba(20, 20, 20, 0.14);
+  --radius: 6px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+}
+
+body {
+  font-family: "Manrope", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* ===== Кнопки и теги ===== */
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  background: var(--green);
+  color: var(--paper);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  border: 2px solid var(--green);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.btn:hover {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+}
+
+.btn--small {
+  padding: 9px 18px;
+  font-size: 14px;
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.btn--outline:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.btn--light {
+  background: var(--paper);
+  color: var(--green);
+  border-color: var(--paper);
+  white-space: nowrap;
+}
+
+.btn--light:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--ink);
+  border-radius: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ===== Шапка ===== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+  background: rgba(244, 241, 234, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 72px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.logo span {
+  font-weight: 500;
+  color: var(--green);
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: var(--ink);
+}
+
+/* ===== Экран 1. Баннер ===== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 110px 0 60px;
+}
+
+.hero__inner {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.hero h1 {
+  margin-bottom: 22px;
+  font-size: 84px;
+  font-weight: 800;
+}
+
+.hero__lead {
+  max-width: 480px;
+  margin-bottom: 34px;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__visual {
+  background: var(--green);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.hero__visual svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ===== Общие стили секций ===== */
+.section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 0 80px;
+}
+
+.section--sand {
+  background: var(--sand);
+}
+
+.section--ink {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.eyebrow {
+  margin-bottom: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--green);
+}
+
+.section--ink .eyebrow {
+  color: var(--gold);
+}
+
+.section h2 {
+  max-width: 760px;
+  margin-bottom: 48px;
+  font-size: 46px;
+  font-weight: 800;
+}
+
+/* ===== Экран 2. О нас ===== */
+.about {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.about__text p {
+  margin-bottom: 18px;
+  font-size: 17px;
+  color: var(--muted);
+}
+
+.about__text .btn {
+  margin-top: 10px;
+}
+
+.stats {
+  border-top: 2px solid var(--ink);
+}
+
+.stat {
+  display: flex;
+  align-items: baseline;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.stat strong {
+  min-width: 140px;
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--green);
+}
+
+.stat span {
+  color: var(--muted);
+}
+
+/* ===== Экран 3. Меню ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 26px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  transition: background 0.25s, color 0.25s, transform 0.25s;
+}
+
+.card:hover {
+  background: var(--green);
+  color: var(--paper);
+  transform: translateY(-4px);
+}
+
+.card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 26px;
+  margin-bottom: 26px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.card:hover .label {
+  color: var(--gold);
+}
+
+.card .tag {
+  padding: 3px 10px;
+  font-size: 11px;
+}
+
+.tag--hit {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+
+.tag--new {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--paper);
+}
+
+.card:hover .tag--new {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--green);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.card p {
+  flex-grow: 1;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.card:hover p {
+  color: rgba(244, 241, 234, 0.8);
+}
+
+.card__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.card:hover .card__bottom {
+  border-color: rgba(244, 241, 234, 0.25);
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.card:hover .btn {
+  background: var(--paper);
+  border-color: var(--paper);
+  color: var(--green);
+}
+
+/* Промо-баннер */
+.promo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 28px;
+  padding: 32px 36px;
+  background: var(--green);
+  color: var(--paper);
+  border-radius: var(--radius);
+}
+
+.promo h3 {
+  margin-bottom: 6px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.promo p {
+  color: rgba(244, 241, 234, 0.8);
+}
+
+/* ===== Экран 4. Процесс ===== */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.step {
+  padding-top: 22px;
+  border-top: 2px solid var(--ink);
+}
+
+.step__num {
+  display: block;
+  margin-bottom: 40px;
+  font-size: 56px;
+  font-weight: 800;
+  color: var(--green);
+  line-height: 1;
+}
+
+.step h3 {
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.step p {
+  font-size: 15px;
+  color: var(--muted);
+}
+
+/* ===== Экран 5. Отзывы ===== */
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+  border: 1px solid rgba(244, 241, 234, 0.2);
+  border-radius: var(--radius);
+}
+
+.review p {
+  margin-bottom: 28px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.review footer {
+  font-size: 14px;
+  color: rgba(244, 241, 234, 0.65);
+}
+
+.review footer strong {
+  color: var(--gold);
+}
+
+/* ===== Экран 6. Контакты ===== */
+.contacts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.info-list li {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.info-list li:first-child {
+  border-top: 2px solid var(--ink);
+}
+
+.info-list span {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.info-list a:hover {
+  color: var(--green);
+}
+
+.form {
+  display: grid;
+  gap: 16px;
+  padding: 34px;
+  background: var(--sand);
+  border-radius: var(--radius);
+}
+
+.form h3 {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form input {
+  padding: 13px 14px;
+  font-family: inherit;
+  font-size: 15px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.form input:focus {
+  outline: 2px solid var(--green);
+  border-color: transparent;
+}
+
+/* ===== Подвал ===== */
+.footer {
+  padding: 26px 0;
+  background: var(--ink);
+  color: rgba(244, 241, 234, 0.7);
+  font-size: 14px;
+}
+
+.footer .logo {
+  color: var(--paper);
+}
+
+.footer .logo span {
+  color: var(--gold);
+}
+
+.footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* ===== Адаптивность ===== */
+@media (max-width: 960px) {
+  .nav {
+    display: none;
+  }
+
+  .hero__inner,
+  .about,
+  .contacts {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 60px;
+  }
+
+  .hero__visual {
+    max-width: 420px;
+  }
+
+  .cards,
+  .reviews {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section h2 {
+    font-size: 38px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .section h2 {
+    font-size: 32px;
+  }
+
+  .cards,
+  .reviews,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .stat {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .promo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}

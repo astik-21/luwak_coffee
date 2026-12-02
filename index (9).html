@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUWAK coffee — кофейня редких сортов</title>
+  <meta name="description" content="LUWAK coffee — кофейня с редкими сортами зерна, свежей обжаркой и домашней выпечкой.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">LUWAK <span>coffee</span></a>
+      <nav class="nav">
+        <a href="#about">О нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#process">Процесс</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#contacts" class="btn btn--small">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Экран 1. Баннер -->
+    <section class="hero" id="top">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <ul class="tags">
+            <li class="tag">Свежая обжарка</li>
+            <li class="tag">12 сортов зерна</li>
+            <li class="tag">Домашняя выпечка</li>
+          </ul>
+          <h1>Кофе без спешки</h1>
+          <p class="hero__lead">Выбираем зерно у небольших ферм, обжариваем каждую неделю и готовим так, чтобы вы чувствовали вкус, а не горечь.</p>
+          <div class="hero__buttons">
+            <a href="#menu" class="btn">Смотреть меню</a>
+            <a href="#about" class="btn btn--outline">О кофейне</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(110 150) rotate(-28)">
+              <ellipse cx="0" cy="0" rx="78" ry="112" fill="#f4f1ea"/>
+              <path d="M0 -112 C -40 -50, 40 50, 0 112" fill="none" stroke="#2f4a3a" stroke-width="12" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(285 300) rotate(24)">
+              <ellipse cx="0" cy="0" rx="62" ry="90" fill="#d9a35f"/>
+              <path d="M0 -90 C -32 -40, 32 40, 0 90" fill="none" stroke="#2f4a3a" stroke-width="10" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(130 380) rotate(60)">
+              <ellipse cx="0" cy="0" rx="40" ry="58" fill="#f4f1ea" opacity="0.55"/>
+              <path d="M0 -58 C -20 -26, 20 26, 0 58" fill="none" stroke="#2f4a3a" stroke-width="7" stroke-linecap="round"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 2. О нас -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">О нас</p>
+        <h2>Маленькая кофейня с большим вниманием к зерну</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>LUWAK coffee начиналась с одной кофемашины и желания варить кофе, который хочется допить до конца. Сегодня мы сами выбираем зерно, сами обжариваем и сами обучаем бариста.</p>
+            <p>Мы не гонимся за скоростью. Каждая чашка — это правильная температура воды, точный помол и пара минут вашего внимания.</p>
+            <a href="#menu" class="btn">Выбрать напиток</a>
+          </div>
+          <div class="stats">
+            <div class="stat">
+              <strong>12</strong>
+              <span>сортов зерна из разных стран</span>
+            </div>
+            <div class="stat">
+              <strong>7 дней</strong>
+              <span>максимум от обжарки до чашки</span>
+            </div>
+            <div class="stat">
+              <strong>5000+</strong>
+              <span>гостей в месяц</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 3. Меню -->
+    <section class="section section--sand" id="menu">
+      <div class="container">
+        <p class="eyebrow">Меню</p>
+        <h2>Что мы готовим</h2>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Кофе</span>
+              <span class="tag tag--hit">Хит</span>
+            </div>
+            <h3>Эспрессо</h3>
+            <p>Плотный вкус с карамельной сладостью и шоколадным послевкусием.</p>
+            <div class="card__bottom">
+              <span class="price">150 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Кофе</span>
+            </div>
+            <h3>Капучино</h3>
+            <p>Двойной эспрессо и нежная молочная пена. Классика на каждый день.</p>
+            <div class="card__bottom">
+              <span class="price">220 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Холодный кофе</span>
+              <span class="tag tag--new">Новинка</span>
+            </div>
+            <h3>Колд брю</h3>
+            <p>Настаивается 14 часов в холодной воде. Мягкий, освежающий, без кислинки.</p>
+            <div class="card__bottom">
+              <span class="price">260 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Кофе</span>
+            </div>
+            <h3>Раф медовый</h3>
+            <p>Эспрессо, сливки и капля цветочного мёда. Тёплый вкус для холодного дня.</p>
+            <div class="card__bottom">
+              <span class="price">290 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Выпечка</span>
+              <span class="tag tag--hit">Хит</span>
+            </div>
+            <h3>Круассан с миндалём</h3>
+            <p>Слоёный и хрустящий, выпекаем каждое утро. Отлично подходит к капучино.</p>
+            <div class="card__bottom">
+              <span class="price">180 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__top">
+              <span class="label">Десерты</span>
+            </div>
+            <h3>Чизкейк</h3>
+            <p>Нежный сливочный чизкейк на песочной основе с ягодным соусом.</p>
+            <div class="card__bottom">
+              <span class="price">240 ₽</span>
+              <a href="#contacts" class="btn btn--small">Заказать</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Промо-баннер -->
+        <div class="promo">
+          <div>
+            <h3>Первый кофе со скидкой 20%</h3>
+            <p>Назовите кодовое слово «LUWAK» бариста при первом заказе.</p>
+          </div>
+          <a href="#contacts" class="btn btn--light">Приходите</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 4. Процесс -->
+    <section class="section" id="process">
+      <div class="container">
+        <p class="eyebrow">Как мы готовим</p>
+        <h2>Путь от зерна до вашей чашки</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step__num">01</span>
+            <h3>Отбираем зерно</h3>
+            <p>Работаем напрямую с небольшими фермами и пробуем каждую партию.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">02</span>
+            <h3>Обжариваем</h3>
+            <p>Обжариваем небольшими партиями, чтобы сохранить аромат и сладость.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">03</span>
+            <h3>Подбираем рецепт</h3>
+            <p>Бариста настраивает помол и температуру под каждую новую партию.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">04</span>
+            <h3>Подаём вам</h3>
+            <p>Готовим при вас и подаём, пока кофе раскрывает вкус и аромат.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 5. Отзывы -->
+    <section class="section section--ink" id="reviews">
+      <div class="container">
+        <p class="eyebrow">Отзывы</p>
+        <h2>Что говорят гости</h2>
+        <div class="reviews">
+          <blockquote class="review">
+            <p>Лучший капучино в городе. Захожу каждое утро по дороге на работу, бариста уже знают мой заказ.</p>
+            <footer><strong>Анна</strong> · постоянный гость</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Попробовал колд брю — не ожидал, что холодный кофе может быть таким мягким. Теперь беру зерно домой.</p>
+            <footer><strong>Дмитрий</strong> · любитель альтернативы</footer>
+          </blockquote>
+          <blockquote class="review">
+            <p>Уютно, тихо, можно спокойно поработать. А круассаны с миндалём просто тают.</p>
+            <footer><strong>Мария</strong> · фрилансер</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Экран 6. Контакты -->
+    <section class="section" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <p class="eyebrow">Контакты</p>
+          <h2>Приходите в гости</h2>
+          <ul class="info-list">
+            <li><span>Адрес</span>г. Москва, ул. Кофейная, 12</li>
+            <li><span>Часы работы</span>ежедневно с 8:00 до 22:00</li>
+            <li><span>Телефон</span><a href="tel:+70000000000">+7 (000) 000-00-00</a></li>
+            <li><span>Почта</span><a href="mailto:hello@luwak.coffee">hello@luwak.coffee</a></li>
+          </ul>
+        </div>
+
+        <form class="form" action="#" method="post">
+          <h3>Забронировать столик</h3>
+          <label>Ваше имя
+            <input type="text" name="name" placeholder="Например, Алексей" required>
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+          </label>
+          <label>Дата и время
+            <input type="datetime-local" name="date">
+          </label>
+          <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">LUWAK <span>coffee</span></a>
+      <p>© 2026 LUWAK coffee. Учебный проект.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
